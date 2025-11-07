@@ -9,7 +9,7 @@ Based on **Fira Code** by Nikita Prokopov and contributors.
 Licensed under **SIL Open Font License 1.1**. See `LICENSE`.
 
 ## Install
-Download `fonts/KimCode-Regular.ttf` and install it as usual.
+[Download `fonts/KimCode-Regular.ttf`](https://github.com/CuteMurasame/KimCode/raw/refs/heads/main/fonts/KimCode-Regular.ttf) and install it as usual.
 
 ## Notes
 This project is not affiliated with or endorsed by the original authors.
